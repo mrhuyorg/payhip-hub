@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mrhuyorg.github.io/payhip-hub/sitemap.xml
